@@ -1,4 +1,9 @@
 Welcome to the nexus-rest-client wiki!
 
-- [Wiki in English](/oobj/nexus-rest-client/wiki/English)
-- [Wiki em Português-BR](/oobj/nexus-rest-client/wiki/Português)
+# Contents
+- [Dependencies and Limitations](/oobj/nexus-rest-client/wiki/Dependencies-And-Limitations)
+- [Getting Started](/oobj/nexus-rest-client/wiki/Getting-Started)
+- [Features](/oobj/nexus-rest-client/wiki/Features)
+- [How to Use it](/oobj/nexus-rest-client/wiki/Hot-To-Use)
+- [Contributing](/oobj/nexus-rest-client/wiki/Contributing)
+- [FAQ - Frequently Asked Questions](/oobj/nexus-rest-client/wiki/FAQ)
