@@ -1,1 +1,0 @@
-Welcome to the nexus-rest-client wiki in English!
