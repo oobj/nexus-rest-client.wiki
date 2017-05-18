@@ -31,7 +31,7 @@ This library depends on:
 So, to use it your project must be Spring-based.
 
 ## i18n
-Since the beginning, we take care about to provide internationalized messages.
+Since the beginning, we take care about internationalized messages.
 
 Nowadays, the library supports both English and Portuguese-BR languages.
 
@@ -47,4 +47,4 @@ public ReloadableResourceBundleMessageSource messageSource() {
 	return messageSource;
 }
 ```
-Notice that`classpath:locale/messages` is supposed to be your default basename.
+Notice that`classpath:locale/messages` is supposed to be your default basename and `classpath:i18n/messages` it's from Nexus Rest Client.
