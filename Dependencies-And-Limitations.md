@@ -1,6 +1,12 @@
 # Contents
+
 1. [Dependencies](#dependencies)
-1. [Limitations](#limitations)
+   1. [Test dependencies](#test-dependencies)
+   2. [Maven plugins](#maven-plugins)
+2. [Limitations](#limitations)
+   1. [You'll need Spring](#youll-need-spring)
+   2. [i18n](#i18n)
+
 
 ## Dependencies
 This library depends on:
@@ -22,6 +28,10 @@ This library depends on:
 | [jaxb2-maven-plugin](http://www.mojohaus.org/jaxb2-maven-plugin/Documentation/v2.2/example_xjc_basic.html) | 2.2 | Generate JAXB source from Apache Maven and Sonatype Nexus .xsd files |
 | [maven-resources-plugin](https://maven.apache.org/plugins/maven-resources-plugin/index.html) | 3.0.2 | Apply the UTF-8 encoding|
 | [maven-compiler-plugin](https://maven.apache.org/plugins/maven-compiler-plugin/) | 3.6.1 | Compile the Java source-code |
+
+
+***
+
 
 ## Limitations
 
