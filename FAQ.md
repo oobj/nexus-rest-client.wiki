@@ -7,7 +7,7 @@
 1. [What did you used to create this library?](#what-did-you-used-to-create-this-library)
 1. [I had an idea and I wanna help you. So...](#i-had-an-idea-and-i-wanna-help-you-so)
 1. [I found a bug. So...](#i-found-a-bug-so)
-1. [I don't like your library. Do you recommend me another one?]()
+1. [I don't like your library. Do you recommend me another one?](#i-dont-like-your-library-do-you-recommend-me-another-one)
 
 ## Tell me, in a few words, what is Nexus Rest Client?
 It's a simple Java library that integrates with [Sonatype Nexus Repository Manager 2.x](http://books.sonatype.com/nexus-book/reference/index.html).
