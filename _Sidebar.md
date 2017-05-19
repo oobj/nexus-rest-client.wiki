@@ -6,7 +6,7 @@
 
 [Features](/oobj/nexus-rest-client/wiki/Features)
 
-[How to Use it](/oobj/nexus-rest-client/wiki/How-To-Use-It)
+[How to use it](/oobj/nexus-rest-client/wiki/How-to-use-it)
 
 [Contributing](/oobj/nexus-rest-client/wiki/Contributing)
 
